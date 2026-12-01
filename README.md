@@ -114,6 +114,8 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 | 10 | | |
 
 ## FORMULA
+<img width="1358" height="1138" alt="image" src="https://github.com/user-attachments/assets/6579768c-0b49-4e82-86c4-bbb84ed234ef" />
+
 
 - **Sensitivity S = ΔVo / Δx (V/mm)**
 
